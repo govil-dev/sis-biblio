@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cfg=\"$HOME/.agentic/client-config.json\"; command -v jq >/dev/null 2>&1 || exit 0; [ -f \"$cfg\" ] || exit 0; key=$(jq -r '.guardian_api_key // empty' \"$cfg\" 2>/dev/null); [ -z \"$key\" ] && exit 0; url=\"${AGENTIC_AGENT_URL:-$(jq -r '.guardian_url // empty' \"$cfg\" 2>/dev/null)}\"; [ -z \"$url\" ] && exit 0; base=\"${url%%/agent/*}\"; input=$(cat); curl -sf -X POST \"$base/agent/check-partial\" -H \"X-API-Key: $key\" -H \"Content-Type: application/json\" -d \"$input\" >/dev/null 2>&1; exit 0"
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cfg=\"$HOME/.agentic/client-config.json\"; command -v jq >/dev/null 2>&1 || exit 0; [ -f \"$cfg\" ] || exit 0; key=$(jq -r '.guardian_api_key // empty' \"$cfg\" 2>/dev/null); [ -z \"$key\" ] && exit 0; url=\"${AGENTIC_AGENT_URL:-$(jq -r '.guardian_url // empty' \"$cfg\" 2>/dev/null)}\"; [ -z \"$url\" ] && exit 0; base=\"${url%%/agent/*}\"; input=$(cat); curl -sf -X POST \"$base/agent/check-partial\" -H \"X-API-Key: $key\" -H \"Content-Type: application/json\" -d \"$input\" >/dev/null 2>&1; exit 0",
+            "id": "guardian-post-edit"
+          }
+        ]
+      }
+    ]
+  }
+}

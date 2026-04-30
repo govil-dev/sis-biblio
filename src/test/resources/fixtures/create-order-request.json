@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "productId": "prod-001", "quantity": 2 },
+    { "productId": "prod-002", "quantity": 1 }
+  ],
+  "paymentMethod": "CARD"
+}

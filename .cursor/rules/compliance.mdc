@@ -1,0 +1,9 @@
+---
+description: "Compliance del proyecto"
+globs: "**/*"
+alwaysApply: true
+---
+
+## Compliance
+GDPR
+SOX

@@ -1,0 +1,8 @@
+name: OMS-JAVA-HEX-rules
+version: 0.1.0
+schema: v1
+
+rules:
+  - "Testing Standards: Minimum 80% test coverage for domain/application layers. Never mock the domain; only mock ports. Use Testcontainers for integration tests (H2 prohibited). Fixtures must be JSON in `src/test/resources/fixtures/`. [language=general] [category=inferred] Dependency Injection & Prohibitions: Only constructor injection is allowed (`@Autowired` field injection prohibited). `Optional` as method parameter, `System.out.println`, native JPA queries (without rationale), and Lombok are pro"
+
+docs: []

@@ -1,0 +1,4 @@
+logging:
+  level:
+    com.acme.oms: INFO
+    org.springframework.kafka: WARN

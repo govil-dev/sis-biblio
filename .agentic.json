@@ -1,0 +1,10 @@
+{
+  "project_code": "OMS-JAVA-HEX",
+  "project_name": "ORDER MANAGEMENT SYSTEM",
+  "language": "Java",
+  "project_id": "81a13df0-d513-4241-bf5e-bb5289643608",
+  "repo_url": "https://github.com/govil-dev/sis-biblio.git",
+  "default_branch": "main",
+  "framework": "Spring WebFlux",
+  "service_code": "oms-java-hex"
+}
