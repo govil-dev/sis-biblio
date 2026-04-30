@@ -8,4 +8,6 @@ import java.time.Instant;
 public interface SpringDataOrderRepository extends ReactiveCrudRepository<OrderJpaEntity, String> {
 
     Mono<Long> countByCustomerIdAndCreatedAtGreaterThanEqual(String customerId, Instant since);
+
+    Mono<OrderJpaEntity> findByOrderNumber(String orderNumber);
 }
